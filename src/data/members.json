@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "id": 1,
+      "name": "Shantha Gowda HB",
+      "role": "Charter President",
+      "image": "/images/members/SGHB.jpeg",
+      "bio": "Dedicated community leader with 15+ years of experience in social service"
+    },
+    {
+      "id": 2,
+      "name": "Rama K",
+      "role": "Vice President",
+      "image": "/images/members/priya-sharma.jpg",
+      "bio": "Passionate about education and women empowerment initiatives"
+    },
+    {
+    "id": 3,
+      "name": "Chandrashekharr Katraal",
+      "role": "Secretary",
+      "image": "/images/members/sarah-johnson.jpg",
+      "bio": "Organizing events and coordinating community outreach programs"
+    },
+    {
+      "id": 4,
+      "name": "Chandrashekhar Shetty",
+      "role": "Treasurer",
+      "image": "/images/members/CSS.jpeg",
+      "bio": "Financial expert ensuring transparent fund management and accountability"
+    },
+    {
+      "id": 3,
+      "name": "Chandrashekharr Katraal",
+      "role": "Secretary",
+      "image": "/images/members/sarah-johnson.jpg",
+      "bio": "Organizing events and coordinating community outreach programs"
+    }
+  ]
+}

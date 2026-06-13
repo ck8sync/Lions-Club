@@ -1,0 +1,5 @@
+export { Home } from './Home'
+export { Members } from './Members'
+export { Events } from './Events'
+export { Gallery } from './Gallery'
+export { About } from './About'

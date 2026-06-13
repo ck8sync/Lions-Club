@@ -1,0 +1,52 @@
+{
+  "events": [
+    {
+      "id": 1,
+      "title": "Community Health Camp",
+      "date": "2024-07-15",
+      "time": "09:00 AM - 04:00 PM",
+      "location": "Marasandra Community Center",
+      "description": "Free health checkup and medical consultation camp for all community members",
+      "image": "/images/events/health-camp.jpg",
+      "category": "Health",
+      "attendees": 150,
+      "featured": true
+    },
+    {
+      "id": 2,
+      "title": "Youth Leadership Program",
+      "date": "2024-08-01",
+      "time": "02:00 PM - 05:00 PM",
+      "location": "Community Hall",
+      "description": "Training program to develop leadership skills in young minds",
+      "image": "/images/events/youth-program.jpg",
+      "category": "Education",
+      "attendees": 75,
+      "featured": true
+    },
+    {
+      "id": 3,
+      "title": "Environmental Cleanup Drive",
+      "date": "2024-08-10",
+      "time": "06:00 AM - 10:00 AM",
+      "location": "Local Parks & Green Spaces",
+      "description": "Eco-friendly initiative to clean and beautify our neighborhood",
+      "image": "/images/events/cleanup-drive.jpg",
+      "category": "Environment",
+      "attendees": 200,
+      "featured": false
+    },
+    {
+      "id": 4,
+      "title": "Annual Charity Gala",
+      "date": "2024-09-20",
+      "time": "06:00 PM - 10:00 PM",
+      "location": "Grand Ballroom, Bangalore",
+      "description": "Fundraising gala supporting our community development projects",
+      "image": "/images/events/gala-dinner.jpg",
+      "category": "Fundraiser",
+      "attendees": 500,
+      "featured": true
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "galleries": [
+    {
+      "id": 1,
+      "title": "Community Health Camp 2024",
+      "category": "Health Initiatives",
+      "coverImage": "/images/gallery/health-camp-cover.jpg",
+      "images": [
+        {
+          "id": "h1",
+          "url": "/images/gallery/health-camp-01.jpg",
+          "alt": "Medical consultation at health camp",
+          "caption": "Expert doctors providing free consultation"
+        },
+        {
+          "id": "h2",
+          "url": "/images/gallery/health-camp-02.jpg",
+          "alt": "Health checkup station",
+          "caption": "Participants receiving health checkups"
+        },
+        {
+          "id": "h3",
+          "url": "/images/gallery/health-camp-03.jpg",
+          "alt": "Team members at event",
+          "caption": "Team members assisting participants"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Environmental Cleanup Drive",
+      "category": "Environmental Projects",
+      "coverImage": "/images/gallery/cleanup-cover.jpg",
+      "images": [
+        {
+          "id": "c1",
+          "url": "/images/gallery/cleanup-01.jpg",
+          "alt": "Volunteers cleaning the park",
+          "caption": "Volunteers working to beautify green spaces"
+        },
+        {
+          "id": "c2",
+          "url": "/images/gallery/cleanup-02.jpg",
+          "alt": "Before and after cleanup",
+          "caption": "Transformation of local parks"
+        }
+      ]
+    }
+  ]
+}

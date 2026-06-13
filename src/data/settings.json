@@ -1,0 +1,23 @@
+{
+  "siteName": "Lions Club of Marasandra Provident Welworth City",
+  "siteDomain": "lionsclubmarasandra.org",
+  "siteDescription": "Serving the community with pride and purpose",
+  "logo": "/images/logos/lions-logo.jpeg",
+  "favicon": "/images/logos/lions-logo.jpeg",
+  "heroTitle": "Serving Our Community with Pride and Purpose",
+  "heroSubtitle": "Building a better future through community service and charitable initiatives",
+  "socialLinks": {
+    "facebook": "https://facebook.com/lionsclubmarasandra",
+    "instagram": "https://instagram.com/lionsclubmarasandra",
+    "twitter": "https://twitter.com/lionsmarasandra",
+    "linkedin": "https://linkedin.com/company/lions-club-marasandra"
+  },
+  "contactEmail": "info@lionsclubmarasandra.org",
+  "contactPhone": "+91-XXXXXXXXXX",
+  "contactAddress": "Marasandra, Bangalore, India",
+  "colors": {
+    "primary": "#039be5",
+    "secondary": "#f7af1f",
+    "accent": "#cc6d13"
+  }
+}
